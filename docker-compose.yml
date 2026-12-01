@@ -1,4 +1,3 @@
-
 services:
   backend:
     build:
@@ -16,7 +15,7 @@ services:
     image: postgres:17
     container_name: nexus-db
     ports:
-      - "5432:5432"
+      - "5433:5432"
     environment:
       POSTGRES_USER: nexus_user
       POSTGRES_PASSWORD: local_dev_password
